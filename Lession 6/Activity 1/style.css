@@ -1,0 +1,37 @@
+body {
+	width: 100vw;
+	height: 100vh;
+}
+
+.box {
+	width: 100pt;
+	height: 50pt;
+	font-size: 1.3em;
+	border-radius: 10pt;
+	border: 2pt solid black;
+	text-align: center;
+	display: flex;
+	justify-content: center; /* Horizontal */
+	align-items: center;
+}
+
+#box1 {
+	position: absolute;
+	top: 50pt;
+	left: 250pt;
+}
+#box2 {
+	position: relative;
+	top: 40vh;
+	left: 50vw;
+}
+#box3 {
+	position: fixed;
+	top: 100pt;
+	left: 100pt;
+}
+#box4 {
+	position: sticky;
+	top: 200pt;
+	left: 100pt;
+}

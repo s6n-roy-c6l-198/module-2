@@ -1,0 +1,42 @@
+body {
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+	flex-direction: column;
+}
+
+.divs {
+	margin: 5px;
+	width: 50vw;
+	height: 10vh;
+	font-size: 2em;
+	border-radius: 10pt;
+	display: flex;
+	text-align: center;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+	background-color: lightblue;
+	color: darkblue;
+}
+
+#div1 {
+	text-decoration: overline underline;
+	text-transform: capitalize;
+}
+
+#div2 {
+	text-decoration: double underline;
+	text-transform: uppercase;
+}
+
+#div3 {
+	text-decoration: wavy line-through;
+	text-transform: lowercase;
+}
+
+#div4 {
+	text-decoration: dashed underline;
+	text-transform: none;
+}

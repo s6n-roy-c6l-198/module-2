@@ -1,0 +1,31 @@
+body {
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+	flex-direction: column;
+}
+
+.box {
+	margin: 5px;
+	width: 80vw;
+	height: 20vh;
+	font-size: 1.3em;
+	border-radius: 10pt;
+	border: 2pt solid black;
+	text-align: center;
+}
+
+img {
+	width: 100px;
+	height: 100px;
+	border-radius: 10pt;
+}
+
+img.left {
+	float: left;
+}
+img.right {
+	float: right;
+}

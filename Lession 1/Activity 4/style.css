@@ -1,0 +1,37 @@
+body {
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+	flex-direction: column;
+}
+
+.divs {
+	margin: 5px;
+	width: 50vw;
+	height: 10vh;
+	font-size: 2em;
+	border-radius: 10pt;
+	display: flex;
+	text-align: center;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+}
+
+.textdiv {
+	font-size: 1.25em;
+	margin: 5px;
+	width: 60vw;
+	text-align: center;
+}
+
+#div1 {
+	background-color: skyblue;
+	color: darkblue;
+}
+
+#div2 {
+	background-color: darkblue;
+	color: skyblue;
+}

@@ -1,0 +1,37 @@
+body {
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+	flex-direction: column;
+}
+
+.divs {
+	margin: 5px;
+	width: 50vw;
+	height: 10vh;
+	font-size: 2em;
+	border-radius: 10pt;
+	display: flex;
+	text-align: center;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+}
+
+#div1 {
+	color: blueviolet;
+	font-family: "Courier New", Courier;
+}
+#div2 {
+	color: darkgoldenrod;
+	font-family: cursive;
+}
+#div3 {
+	color: darkolivegreen;
+	font-family: fantasy;
+}
+#div4 {
+	color: rebeccapurple;
+	font-family: serif;
+}

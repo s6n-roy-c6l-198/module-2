@@ -1,0 +1,16 @@
+body {
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+	flex-direction: column;
+}
+
+button {
+	margin: 5px;
+	width: 50vw;
+	height: 10vh;
+	font-size: 2em;
+	border-radius: 10pt;
+}

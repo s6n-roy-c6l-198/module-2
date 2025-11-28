@@ -1,0 +1,44 @@
+body {
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+	flex-direction: column;
+}
+
+.divs {
+	margin: 5pt;
+	width: 40vw;
+	height: 40vh;
+	font-size: 1.25em;
+	border-radius: 10pt;
+	display: flex;
+	text-align: center;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+}
+
+.rows {
+	display: flex;
+}
+
+#div1 {
+	background-color: skyblue;
+	color: darkblue;
+}
+
+#div2 {
+	background-color: yellow;
+	color: orangered;
+}
+
+#div3 {
+	background-color: darkblue;
+	color: skyblue;
+}
+
+#div4 {
+	background-color: orangered;
+	color: yellow;
+}

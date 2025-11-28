@@ -1,0 +1,41 @@
+body {
+	width: 100vw;
+	height: 100vh;
+}
+
+.box {
+	position: absolute;
+	margin: 5px;
+	width: 80vw;
+	height: 20vh;
+	font-size: 1.3em;
+	border-radius: 10pt;
+	border: 2pt solid black;
+	text-align: center;
+}
+
+#box1 {
+	background-color: aqua;
+	border: 2pt solid black;
+	z-index: 0;
+	top: 0pt;
+	left: 0pt;
+}
+#box2 {
+	background-color: olive;
+	color: yellow;
+	border: 2pt dotted black;
+	opacity: 0.5;
+	z-index: 1;
+	top: 50pt;
+	left: 50pt;
+}
+#box3 {
+	background-color: fuchsia;
+	color: purple;
+	border: 2pt solid grey;
+	opacity: 0.75;
+	z-index: 2;
+	top: 100pt;
+	left: 100pt;
+}

@@ -1,0 +1,44 @@
+body {
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center; /* Horizontal */
+	align-items: center; /* Vertical */
+}
+
+@keyframes anim {
+	0%,
+	100% {
+		width: 30vw;
+		height: 60vh;
+		background-image: linear-gradient(0deg, cyan, blue);
+	}
+	12.5% {
+		background-image: linear-gradient(45deg, cyan, blue);
+	}
+	25% {
+		background-image: linear-gradient(90deg, cyan, blue);
+	}
+	37.5% {
+		background-image: linear-gradient(135deg, cyan, blue);
+	}
+	50% {
+		width: 60vw;
+		height: 30vh;
+		background-image: linear-gradient(180deg, cyan, blue);
+	}
+	62.5% {
+		background-image: linear-gradient(225deg, cyan, blue);
+	}
+	75% {
+		background-image: linear-gradient(270deg, cyan, blue);
+	}
+	87.5% {
+		background-image: linear-gradient(315deg, cyan, blue);
+	}
+}
+
+div {
+	border-radius: 50%;
+	animation: anim 1s infinite;
+}
